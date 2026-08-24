@@ -182,7 +182,7 @@
 			}
 
 			const distance = clamp( Number( this.settings.scrollDistance ) || 900, 300, 1200 );
-			const smoothing = clamp( Number( this.settings.scrub ) || 0, 0, 2 );
+			const smoothing = clamp( Number( this.settings.continuity ) || 0.18, 0.05, 0.5 );
 			this.attachNativeScroll( distance, smoothing );
 		}
 
@@ -261,6 +261,7 @@
 			}
 
 			const value = clamp( progress );
+			this.root.dataset.cstgRendered = value.toFixed( 4 );
 			const gathering = clamp( value / 0.78 );
 			const staggerDuration = 1 + this.geometry.stagger * Math.max( 0, this.items.length - 1 );
 

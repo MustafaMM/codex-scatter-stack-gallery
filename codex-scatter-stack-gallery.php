@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Codex Scatter Stack Gallery for Elementor
  * Description: A full-width, scroll-scrubbed gallery that gathers a sparse image field into a centered stack before revealing a large caption.
- * Version: 1.0.4
+ * Version: 1.0.5
  * Author: Codex
  * Text Domain: codex-scatter-stack-gallery
  * Requires at least: 6.4
@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'CSTG_VERSION', '1.0.4' );
+define( 'CSTG_VERSION', '1.0.5' );
 define( 'CSTG_PATH', plugin_dir_path( __FILE__ ) );
 define( 'CSTG_URL', plugin_dir_url( __FILE__ ) );
 
